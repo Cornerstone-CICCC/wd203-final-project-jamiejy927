@@ -54,7 +54,7 @@ body {
   margin: 0;
   width: 100%;
   min-height: 100vh;
-  background-image: url('/cafe.jpg');
+  background-image: url('/bg-cafe.svg');
   background-size: cover;
   background-position: center top;
   background-repeat: no-repeat;
@@ -62,15 +62,15 @@ body {
 }
 
 body.cart-page-body {
-  background-image: url('/family.jpg') !important;
+  background-image: url('/bg-cart.svg') !important;
 }
 
 body.checkout-page-body {
-  background-image: url('/friends.jpg') !important;
+  background-image: url('/bg-checkout.svg') !important;
 }
 
 body.favorites-page-body {
-  background-image: url('/cup.jpg') !important;
+  background-image: url('/bg-favorites.svg') !important;
 }
 
 #root {
